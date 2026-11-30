@@ -1,0 +1,33 @@
+name: Release
+
+# Publication sur PyPI par trusted publishing : aucun token, PyPI vérifie l’identité
+# du workflow par OIDC. Déclenchée par la publication d’une release GitHub.
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  pypi:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+
+      - name: Test
+        run: |
+          uv sync --all-extras
+          uv run pytest -q
+
+      - name: Build
+        run: uv build
+
+      - name: Publish
+        uses: pypa/gh-action-pypi-publish@release/v1
