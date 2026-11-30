@@ -2,8 +2,8 @@
   "name": "comptine",
   "description": "Déclarer la garde d'enfants à domicile à l'Urssaf (Pajemploi) : estimation, prédéclaration, déclaration sous mandat de tierce déclaration.",
   "version": "0.1.0",
-  "author": { "name": "Benoît Perrin" },
-  "homepage": "https://github.com/benoitperrin/comptine",
-  "repository": "https://github.com/benoitperrin/comptine",
+  "author": { "name": "Société atlantique des sciences du logiciel" },
+  "homepage": "https://github.com/atlantique-logiciel/comptine",
+  "repository": "https://github.com/atlantique-logiciel/comptine",
   "license": "MIT"
 }
