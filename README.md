@@ -74,6 +74,15 @@ Le détail est dans `docs/api/business-rules.md`, la reconnaissance initiale dan
 
 ## Installation
 
+Depuis PyPI :
+
+```bash
+uv tool install comptine          # CLI
+uv tool install "comptine[mcp]"    # CLI et serveur MCP
+```
+
+Pour travailler sur le code :
+
 ```bash
 uv pip install -e ".[dev]"
 ```
@@ -152,7 +161,7 @@ claude --plugin-dir /chemin/vers/comptine
 Pour tout autre client MCP, la commande est `comptine-mcp` en stdio. Chez Codex :
 
 ```bash
-codex mcp add comptine -- uvx --from "comptine[mcp] @ git+https://github.com/atlantique-logiciel/comptine" comptine-mcp
+codex mcp add comptine -- uvx --from "comptine[mcp]" comptine-mcp
 ```
 
 Avec plusieurs employeurs en configuration, `COMPTINE_EMPLOYEUR` désigne celui sur
