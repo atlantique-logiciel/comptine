@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Unofficial Python client and CLI for the Urssaf 'Tierce Déclaration Pajemploi' API"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Benoît Perrin", email = "contact@atlantique-logiciel.fr" }]
+authors = [{ name = "Société atlantique des sciences du logiciel", email = "contact@atlantique-logiciel.fr" }]
 requires-python = ">=3.11"
 keywords = ["urssaf", "pajemploi", "tierce-declaration", "tdpaje", "payroll", "france"]
 classifiers = [
@@ -49,8 +49,8 @@ comptine = "comptine.cli:main"
 comptine-mcp = "comptine.mcp_server:main"
 
 [project.urls]
-Repository = "https://github.com/benoitperrin/comptine"
-Issues = "https://github.com/benoitperrin/comptine/issues"
+Repository = "https://github.com/atlantique-logiciel/comptine"
+Issues = "https://github.com/atlantique-logiciel/comptine/issues"
 
 [build-system]
 requires = ["hatchling"]

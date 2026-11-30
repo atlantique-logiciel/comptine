@@ -91,7 +91,7 @@ def main() -> None:
     hdr = {
         "Authorization": f"Bearer {token}",
         "Accept": "application/json",
-        "User-Agent": "comptine/0.1 (+https://github.com/benoitperrin/comptine)",
+        "User-Agent": "comptine/0.1 (+https://github.com/atlantique-logiciel/comptine)",
     }
     findings: list[dict[str, Any]] = []
     base = cfg.env.api_base

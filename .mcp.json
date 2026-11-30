@@ -4,7 +4,7 @@
       "command": "uvx",
       "args": [
         "--from",
-        "comptine[mcp] @ git+https://github.com/benoitperrin/comptine",
+        "comptine[mcp] @ git+https://github.com/atlantique-logiciel/comptine",
         "comptine-mcp"
       ]
     }

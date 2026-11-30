@@ -145,7 +145,7 @@ class ApiClient(AbstractContextManager["ApiClient"]):
         http = httpx.Client(
             timeout=cfg.http_timeout_seconds,
             headers={
-                "User-Agent": "comptine/0.1 (+https://github.com/benoitperrin/comptine)",
+                "User-Agent": "comptine/0.1 (+https://github.com/atlantique-logiciel/comptine)",
                 "Accept": "application/json",
             },
         )
