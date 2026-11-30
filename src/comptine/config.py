@@ -174,7 +174,7 @@ def load_config(path: Path | None = None, env_override: Environment | None = Non
     config_path = path or default_config_path(target_env)
     if not config_path.exists():
         raise FileNotFoundError(
-            f"No pajemploi config at {config_path}. Create one (mode 600) — see README."
+            f"No comptine config at {config_path}. Create one (mode 600) — see README."
         )
     cfg = Config.from_file(config_path)
     if target_env is not None:
