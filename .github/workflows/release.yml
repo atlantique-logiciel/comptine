@@ -23,7 +23,7 @@ jobs:
 
       - name: Test
         run: |
-          uv sync --all-extras
+          uv sync --locked --all-extras
           uv run pytest -q
 
       - name: Build
